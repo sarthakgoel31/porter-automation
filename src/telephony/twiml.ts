@@ -1,7 +1,7 @@
 // src/telephony/twiml.ts
 // Builds Twilio TwiML for the conversational inbound driver call. The driver speaks (Twilio does
 // Hindi speech-to-text in <Gather input="speech">), we reply with the next leg, and loop. Provider
-// = Twilio (no FloBiz infra; cheap; reliable). Decision logic lives in ./guide.ts.
+// = Twilio (cheap; reliable; fully standalone). Decision logic lives in ./guide.ts.
 const VOICE = 'Polly.Aditi'; // Amazon Polly Hindi voice (built into Twilio <Say>)
 const LANG = 'hi-IN';
 const ACTION = '/voice/twilio-inbound';

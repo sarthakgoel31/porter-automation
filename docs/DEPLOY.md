@@ -72,7 +72,7 @@ Two routes, pick one:
 
 ### Route 2 (real APK): Capacitor wrapper
 - `cd web && npm i @capacitor/core @capacitor/cli @capacitor/android`
-- `npx cap init "Porter Cockpit" com.flobiz.portercockpit --web-dir=dist`
+- `npx cap init "Porter Cockpit" com.portercockpit.app --web-dir=dist`
 - `npm run build && npx cap add android && npx cap sync && npx cap open android`
 - Build the APK in Android Studio (same tooling as the `android/` capture app).
 - Note: this is a SEPARATE Android project from `android/` (the capture app). They can share the

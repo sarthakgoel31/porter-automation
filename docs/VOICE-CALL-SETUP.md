@@ -18,7 +18,7 @@ AI:     Bahut badhiya! Aa jaiye, dhanyavaad.
 **Reliability by design:** the AI only ever speaks directions it *knows* (from the landmark KB).
 Anything it doesn't recognise → it routes the driver to the known waypoint (Canara Bank) and re-asks;
 if it's still stuck (or the line is silent) → it **connects him to the owner**. It never dead-ends and
-never invents a wrong turn. No FloBiz infra; standalone; minimal cost.
+never invents a wrong turn. Fully standalone; minimal cost.
 
 ## What's already built (backend — done + tested)
 - `POST /voice/twilio-inbound` runs the whole conversation (Twilio does the Hindi speech-to-text in

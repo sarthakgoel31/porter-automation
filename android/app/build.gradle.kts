@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.flobiz.portercapture"
+    namespace = "com.portercockpit.portercapture"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.flobiz.portercapture"
+        applicationId = "com.portercockpit.portercapture"
         minSdk = 24
         targetSdk = 34
         versionCode = 1

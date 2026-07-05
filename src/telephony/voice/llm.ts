@@ -1,6 +1,6 @@
 // src/telephony/voice/llm.ts
-// Minimal OpenAI-compatible chat client — the same "bring your own LLM" shape Cashflohero uses
-// (custom_llm). Works with Gemini (its OpenAI-compat endpoint), Groq, OpenAI, or any compatible API.
+// Minimal OpenAI-compatible chat client — a "bring your own LLM" design
+// Works with Gemini (its OpenAI-compat endpoint), Groq, OpenAI, or any compatible API.
 // MockChat lets tests drive the conversation without a key.
 
 export interface ChatMessage { role: 'system' | 'user' | 'assistant'; content: string }

@@ -43,7 +43,7 @@ Before I set everything up, could you please help me confirm a few things:
 Thank you — happy to hop on a quick call.
 
 Best regards,
-[Your name] · [Shop name] · [Phone] · aryan.garg@flobiz.in
+[Your name] · [Shop name] · [Phone] · [your email]
 
 ---
 

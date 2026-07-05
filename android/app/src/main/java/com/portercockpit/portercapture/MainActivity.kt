@@ -1,4 +1,4 @@
-package com.flobiz.portercapture
+package com.portercockpit.portercapture
 
 import android.content.Intent
 import android.os.Bundle

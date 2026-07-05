@@ -1,4 +1,4 @@
-package com.flobiz.portercapture
+package com.portercockpit.portercapture
 
 import org.json.JSONObject
 import java.net.HttpURLConnection
